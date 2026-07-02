@@ -3,6 +3,7 @@
 **저자:** Serge Persky  
 **출처:** https://ltikorea.buk.io/@ka1995  
 **책 ID:** ka1995  
+**장르:** 전래동화  
 
 ## About The Digital Library of Korean Classics
 

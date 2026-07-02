@@ -3,6 +3,7 @@
 **저자:** Hwang Jini et al.  
 **출처:** https://ltikorea.buk.io/@ka1981  
 **책 ID:** ka1981  
+**장르:** 애정시  
 
 ## About The Digital Library of Korean Classics
 

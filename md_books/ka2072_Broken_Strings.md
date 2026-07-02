@@ -3,6 +3,7 @@
 **저자:** Kang Kyung-ae  
 **출처:** https://ltikorea.buk.io/@ka2072  
 **책 ID:** ka2072  
+**장르:** 사회비판  
 
 Broken Strings
 

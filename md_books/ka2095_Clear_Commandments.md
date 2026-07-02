@@ -3,6 +3,7 @@
 **저자:** Kim Dong-in  
 **출처:** https://ltikorea.buk.io/@ka2095  
 **책 ID:** ka2095  
+**장르:** 풍자/해학  
 
 Clear Commandments
 

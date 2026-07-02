@@ -3,6 +3,7 @@
 **저자:** Kim Dong-in  
 **출처:** https://ltikorea.buk.io/@ka2056  
 **책 ID:** ka2056  
+**장르:** 풍자/해학  
 
 Our Toes Are Alike
 

@@ -3,6 +3,7 @@
 **저자:** Lee Hyoseok  
 **출처:** https://ltikorea.buk.io/@ka2085  
 **책 ID:** ka2085  
+**장르:** 치정/욕망  
 
 The Sick Rose
 

@@ -3,6 +3,7 @@
 **저자:** Kye Yong-muk  
 **출처:** https://ltikorea.buk.io/@ka2097  
 **책 ID:** ka2097  
+**장르:** 사회비판  
 
 Counting Stars
 

@@ -3,6 +3,7 @@
 **저자:** Yi I et al.  
 **출처:** https://ltikorea.buk.io/@ka1993  
 **책 ID:** ka1993  
+**장르:** 서정시  
 
 ## About The Digital Library of Korean Classics
 

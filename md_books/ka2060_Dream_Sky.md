@@ -3,6 +3,7 @@
 **저자:** Shin Chae-ho  
 **출처:** https://ltikorea.buk.io/@ka2060  
 **책 ID:** ka2060  
+**장르:** 판타지  
 
 Dream Sky
 

@@ -3,6 +3,7 @@
 **저자:** Yi Ik-sang  
 **출처:** https://ltikorea.buk.io/@ka2090  
 **책 ID:** ka2090  
+**장르:** 전원/농촌  
 
 Baptism of Soil
 

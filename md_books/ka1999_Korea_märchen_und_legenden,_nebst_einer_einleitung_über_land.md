@@ -3,6 +3,7 @@
 **저자:** H. G. Arnous  
 **출처:** https://ltikorea.buk.io/@ka1999  
 **책 ID:** ka1999  
+**장르:** 전래동화  
 
 ## About The Digital Library of Korean Classics
 

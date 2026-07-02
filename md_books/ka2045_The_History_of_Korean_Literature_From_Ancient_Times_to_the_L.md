@@ -3,6 +3,7 @@
 **저자:** Mi Sook Ko  
 **출처:** https://ltikorea.buk.io/@ka2045  
 **책 ID:** ka2045  
+**장르:** 문학사  
 
 Originally published in Korean as Hankuk Gojeonmunhaksa in 2006.
 

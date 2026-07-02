@@ -3,6 +3,7 @@
 **저자:** Yi Kwang-su  
 **출처:** https://ltikorea.buk.io/@ka2091  
 **책 ID:** ka2091  
+**장르:** 사극  
 
 Gasil
 

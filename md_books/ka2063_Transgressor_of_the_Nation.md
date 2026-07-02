@@ -3,6 +3,7 @@
 **저자:** Ch'ae Man-Sik  
 **출처:** https://ltikorea.buk.io/@ka2063  
 **책 ID:** ka2063  
+**장르:** 사회비판  
 
 Transgressor of the Nation
 

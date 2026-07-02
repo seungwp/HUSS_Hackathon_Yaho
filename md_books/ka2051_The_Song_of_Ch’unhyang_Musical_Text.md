@@ -3,6 +3,7 @@
 **저자:** Ah-jeong Kim and R. B. Graves  
 **출처:** https://ltikorea.buk.io/@ka2051  
 **책 ID:** ka2051  
+**장르:** 로맨스  
 
 The Song of Ch’unhyang: Musical Text
 

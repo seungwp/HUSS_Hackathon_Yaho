@@ -3,6 +3,7 @@
 **저자:** Yi Ik-sang  
 **출처:** https://ltikorea.buk.io/@ka2100  
 **책 ID:** ka2100  
+**장르:** 사회비판  
 
 The Banished
 

@@ -3,6 +3,7 @@
 **저자:** Choi Seo-hae  
 **출처:** https://ltikorea.buk.io/@ka2066  
 **책 ID:** ka2066  
+**장르:** 사회비판  
 
 Consumption
 

@@ -3,6 +3,7 @@
 **저자:** Baek Sin-ae  
 **출처:** https://ltikorea.buk.io/@ka2102  
 **책 ID:** ka2102  
+**장르:** 사회비판  
 
 Poverty
 

@@ -3,6 +3,7 @@
 **저자:** William Elliot Griffis  
 **출처:** https://ltikorea.buk.io/@ka1985  
 **책 ID:** ka1985  
+**장르:** 전래동화  
 
 ## About The Digital Library of Korean Classics
 

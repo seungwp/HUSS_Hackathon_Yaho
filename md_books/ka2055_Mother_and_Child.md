@@ -3,6 +3,7 @@
 **저자:** Kang Kyung-ae  
 **출처:** https://ltikorea.buk.io/@ka2055  
 **책 ID:** ka2055  
+**장르:** 사회비판  
 
 Mother and Child
 

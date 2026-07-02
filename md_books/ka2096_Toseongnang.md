@@ -3,6 +3,7 @@
 **저자:** Kim Sa-ryang  
 **출처:** https://ltikorea.buk.io/@ka2096  
 **책 ID:** ka2096  
+**장르:** 사회비판  
 
 Toseongnang
 

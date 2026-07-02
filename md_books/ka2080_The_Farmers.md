@@ -3,6 +3,7 @@
 **저자:** Cho Myung-hee  
 **출처:** https://ltikorea.buk.io/@ka2080  
 **책 ID:** ka2080  
+**장르:** 사회비판  
 
 The Farmers
 

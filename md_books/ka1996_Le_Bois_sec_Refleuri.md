@@ -3,6 +3,7 @@
 **저자:** Hong-Tjyong-Ou  
 **출처:** https://ltikorea.buk.io/@ka1996  
 **책 ID:** ka1996  
+**장르:** 가족드라마  
 
 ## About The Digital Library of Korean Classics
 

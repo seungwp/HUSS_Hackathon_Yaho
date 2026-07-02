@@ -3,6 +3,7 @@
 **저자:** Lee Mu-young  
 **출처:** https://ltikorea.buk.io/@ka2087  
 **책 ID:** ka2087  
+**장르:** 전원/농촌  
 
 Act 1, Scene 1
 

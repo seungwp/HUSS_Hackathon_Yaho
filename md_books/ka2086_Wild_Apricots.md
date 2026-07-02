@@ -3,6 +3,7 @@
 **저자:** Lee Hyoseok  
 **출처:** https://ltikorea.buk.io/@ka2086  
 **책 ID:** ka2086  
+**장르:** 풍자/해학  
 
 Wild Apricots
 

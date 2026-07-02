@@ -3,6 +3,7 @@
 **저자:** Choi Seo-hae  
 **출처:** https://ltikorea.buk.io/@ka2067  
 **책 ID:** ka2067  
+**장르:** 사회비판  
 
 Homeland
 

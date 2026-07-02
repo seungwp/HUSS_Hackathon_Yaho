@@ -3,6 +3,7 @@
 **저자:** Yi Sang  
 **출처:** https://ltikorea.buk.io/@ka2061  
 **책 ID:** ka2061  
+**장르:** 심리  
 
 Dying Words
 

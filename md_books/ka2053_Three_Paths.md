@@ -3,6 +3,7 @@
 **저자:** Ch'ae Man-Sik  
 **출처:** https://ltikorea.buk.io/@ka2053  
 **책 ID:** ka2053  
+**장르:** 풍자/해학  
 
 Three Paths
 

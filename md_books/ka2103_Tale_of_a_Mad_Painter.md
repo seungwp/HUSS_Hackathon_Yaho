@@ -3,6 +3,7 @@
 **저자:** Kim Dong-in  
 **출처:** https://ltikorea.buk.io/@ka2103  
 **책 ID:** ka2103  
+**장르:** 비극  
 
 Tale of a Mad Painter
 

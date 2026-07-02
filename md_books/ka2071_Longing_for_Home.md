@@ -3,6 +3,7 @@
 **저자:** Jeong In-taek  
 **출처:** https://ltikorea.buk.io/@ka2071  
 **책 ID:** ka2071  
+**장르:** 로맨스  
 
 Longing for Home
 

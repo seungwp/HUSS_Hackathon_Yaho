@@ -3,6 +3,7 @@
 **저자:** James S.Gale  
 **출처:** https://ltikorea.buk.io/@ka1986  
 **책 ID:** ka1986  
+**장르:** 전래동화  
 
 TO
 

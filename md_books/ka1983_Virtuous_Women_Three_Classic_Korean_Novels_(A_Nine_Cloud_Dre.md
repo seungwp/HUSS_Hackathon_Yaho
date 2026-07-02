@@ -3,6 +3,7 @@
 **저자:** Kim Man-Choong et al  
 **출처:** https://ltikorea.buk.io/@ka1983  
 **책 ID:** ka1983  
+**장르:** 가족드라마  
 
 ## About The Digital Library of Korean Classics
 
