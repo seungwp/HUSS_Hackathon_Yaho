@@ -3,7 +3,7 @@
 **저자:** Yi Sang  
 **출처:** https://ltikorea.buk.io/@ka2093  
 **책 ID:** ka2093  
-**장르:** 심리  
+**장르:** Modernist Fiction  
 
 The Darkroom of the Map
 

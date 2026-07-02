@@ -3,7 +3,7 @@
 **저자:** Kim Sa-ryang  
 **출처:** https://ltikorea.buk.io/@ka2076  
 **책 ID:** ka2076  
-**장르:** 사회비판  
+**장르:** Identity Fiction  
 
 Into the Light
 

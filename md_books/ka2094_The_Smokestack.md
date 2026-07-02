@@ -3,7 +3,7 @@
 **저자:** Yun Gi-jeong  
 **출처:** https://ltikorea.buk.io/@ka2094  
 **책 ID:** ka2094  
-**장르:** 사회비판  
+**장르:** Proletarian Fiction  
 
 The Smokestack
 

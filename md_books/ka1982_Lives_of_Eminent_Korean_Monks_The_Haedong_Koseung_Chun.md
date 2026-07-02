@@ -3,7 +3,7 @@
 **저자:** Kakhun  
 **출처:** https://ltikorea.buk.io/@ka1982  
 **책 ID:** ka1982  
-**장르:** 전기  
+**장르:** Buddhist Biography  
 
 ## About The Digital Library of Korean Classics
 

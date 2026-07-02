@@ -3,7 +3,7 @@
 **저자:** Hŏ Giun et al.  
 **출처:** https://ltikorea.buk.io/@ka1998  
 **책 ID:** ka1998  
-**장르:** 고전소설  
+**장르:** Classic Tale Anthology  
 
 ## About The Digital Library of Korean Classics
 

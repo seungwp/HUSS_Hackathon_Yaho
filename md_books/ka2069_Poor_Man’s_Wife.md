@@ -3,7 +3,7 @@
 **저자:** Hyun Jin-geon  
 **출처:** https://ltikorea.buk.io/@ka2069  
 **책 ID:** ka2069  
-**장르:** 가족드라마  
+**장르:** Domestic Drama  
 
 Poor Man’s Wife
 

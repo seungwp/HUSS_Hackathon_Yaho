@@ -3,7 +3,7 @@
 **저자:** Chong Ch΄ol  
 **출처:** https://ltikorea.buk.io/@ka1989  
 **책 ID:** ka1989  
-**장르:** 서정시  
+**장르:** Lyric Poetry  
 
 ## About The Digital Library of Korean Classics
 

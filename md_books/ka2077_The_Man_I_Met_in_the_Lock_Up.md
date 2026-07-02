@@ -3,7 +3,7 @@
 **저자:** Kim Sa-ryang  
 **출처:** https://ltikorea.buk.io/@ka2077  
 **책 ID:** ka2077  
-**장르:** 사회비판  
+**장르:** Prison Fiction  
 
 The Man I Met in the Lock Up
 

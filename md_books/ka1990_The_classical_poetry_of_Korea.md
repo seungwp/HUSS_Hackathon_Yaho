@@ -3,7 +3,7 @@
 **저자:** Kevin O'Rourke  
 **출처:** https://ltikorea.buk.io/@ka1990  
 **책 ID:** ka1990  
-**장르:** 서정시  
+**장르:** Lyric Poetry  
 
 ## About The Digital Library of Korean Classics
 

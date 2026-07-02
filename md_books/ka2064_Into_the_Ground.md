@@ -3,7 +3,7 @@
 **저자:** Cho Myung-hee  
 **출처:** https://ltikorea.buk.io/@ka2064  
 **책 ID:** ka2064  
-**장르:** 사회비판  
+**장르:** Proletarian Fiction  
 
 Into the Ground
 

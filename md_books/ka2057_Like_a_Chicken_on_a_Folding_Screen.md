@@ -3,7 +3,7 @@
 **저자:** Kye Yong-muk  
 **출처:** https://ltikorea.buk.io/@ka2057  
 **책 ID:** ka2057  
-**장르:** 가족드라마  
+**장르:** Domestic Drama  
 
 Like a Chicken on a Folding Screen
 

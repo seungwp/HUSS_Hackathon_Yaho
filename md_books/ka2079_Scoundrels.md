@@ -3,7 +3,7 @@
 **저자:** Kim Yu-jeong  
 **출처:** https://ltikorea.buk.io/@ka2079  
 **책 ID:** ka2079  
-**장르:** 풍자/해학  
+**장르:** Rural Satire  
 
 Scoundrels
 

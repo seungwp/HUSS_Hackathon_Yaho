@@ -3,7 +3,7 @@
 **저자:** Malsook Han  
 **출처:** https://ltikorea.buk.io/@ka2048  
 **책 ID:** ka2048  
-**장르:** 심리  
+**장르:** Existential Fiction  
 
 Originally published in Korean as “Dulles Gonghangeul Ddeonamyeo” in 2008.
 

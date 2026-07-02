@@ -3,7 +3,7 @@
 **저자:** ​Andrea Eckardt  
 **출처:** https://ltikorea.buk.io/@ka2043  
 **책 ID:** ka2043  
-**장르:** 전래동화  
+**장르:** Legend  
 
 ## About The Digital Library of Korean Classics
 

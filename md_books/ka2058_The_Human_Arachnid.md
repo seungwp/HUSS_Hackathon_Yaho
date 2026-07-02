@@ -3,7 +3,7 @@
 **저자:** Kye Yong-muk  
 **출처:** https://ltikorea.buk.io/@ka2058  
 **책 ID:** ka2058  
-**장르:** 사회비판  
+**장르:** Proletarian Fiction  
 
 The Human Arachnid
 

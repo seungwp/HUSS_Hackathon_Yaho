@@ -3,7 +3,7 @@
 **저자:** Kim Yu-jeong  
 **출처:** https://ltikorea.buk.io/@ka2081  
 **책 ID:** ka2081  
-**장르:** 풍자/해학  
+**장르:** Rural Satire  
 
 The Golden Bean Patch
 

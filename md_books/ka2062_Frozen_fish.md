@@ -3,7 +3,7 @@
 **저자:** Ch'ae Man-Sik  
 **출처:** https://ltikorea.buk.io/@ka2062  
 **책 ID:** ka2062  
-**장르:** 로맨스  
+**장르:** Romance  
 
 Frozen Fish
 

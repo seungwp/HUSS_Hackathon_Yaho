@@ -3,7 +3,7 @@
 **저자:** Yang Geon-sik  
 **출처:** https://ltikorea.buk.io/@ka2101  
 **책 ID:** ka2101  
-**장르:** 심리  
+**장르:** Psychological Fiction  
 
 Sad Contradiction
 

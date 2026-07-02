@@ -3,7 +3,7 @@
 **저자:** Lee Hyoseok  
 **출처:** https://ltikorea.buk.io/@ka2083  
 **책 ID:** ka2083  
-**장르:** 치정/욕망  
+**장르:** Passion & Desire  
 
 Bunnyeo
 

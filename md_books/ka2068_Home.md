@@ -3,7 +3,7 @@
 **저자:** Hyun Jin-geon  
 **출처:** https://ltikorea.buk.io/@ka2068  
 **책 ID:** ka2068  
-**장르:** 사회비판  
+**장르:** Colonial Realism  
 
 Home
 

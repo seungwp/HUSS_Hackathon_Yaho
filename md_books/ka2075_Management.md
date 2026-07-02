@@ -3,7 +3,7 @@
 **저자:** Kim Nam-cheon  
 **출처:** https://ltikorea.buk.io/@ka2075  
 **책 ID:** ka2075  
-**장르:** 사회비판  
+**장르:** Intellectual Fiction  
 
 Management
 

@@ -3,7 +3,7 @@
 **저자:** Moo-Sook Hahn  
 **출처:** https://ltikorea.buk.io/@ka2047  
 **책 ID:** ka2047  
-**장르:** 가족드라마  
+**장르:** Family Saga  
 
 Originally published in Korean as Seokryunamujip Eyagi in 1992.
 

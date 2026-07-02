@@ -3,7 +3,7 @@
 **저자:** Horace Newton Allen  
 **출처:** https://ltikorea.buk.io/@ka1987  
 **책 ID:** ka1987  
-**장르:** 전래동화  
+**장르:** Folk Tale  
 
 ## About The Digital Library of Korean Classics
 

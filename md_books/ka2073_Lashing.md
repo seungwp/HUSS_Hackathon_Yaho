@@ -3,7 +3,7 @@
 **저자:** Kim Dong-in  
 **출처:** https://ltikorea.buk.io/@ka2073  
 **책 ID:** ka2073  
-**장르:** 사회비판  
+**장르:** Prison Fiction  
 
 Lashing: Notes from a Prison Journal
 

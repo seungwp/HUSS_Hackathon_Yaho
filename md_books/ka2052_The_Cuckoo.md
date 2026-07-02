@@ -3,7 +3,7 @@
 **저자:** Ch'ae Man-Sik  
 **출처:** https://ltikorea.buk.io/@ka2052  
 **책 ID:** ka2052  
-**장르:** 비극  
+**장르:** Tragic Romance  
 
 The Cuckoo
 

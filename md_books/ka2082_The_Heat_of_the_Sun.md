@@ -3,7 +3,7 @@
 **저자:** Kim Yu-jeong  
 **출처:** https://ltikorea.buk.io/@ka2082  
 **책 ID:** ka2082  
-**장르:** 비극  
+**장르:** Tragedy  
 
 The Heat of the Sun
 

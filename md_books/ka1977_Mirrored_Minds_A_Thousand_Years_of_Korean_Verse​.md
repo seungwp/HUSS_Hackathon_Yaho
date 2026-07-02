@@ -3,7 +3,7 @@
 **저자:** Ch'oe Ch'iwon et al.  
 **출처:** https://ltikorea.buk.io/@ka1977  
 **책 ID:** ka1977  
-**장르:** 서정시  
+**장르:** Lyric Poetry  
 
 ## About The Digital Library of Korean Classics
 

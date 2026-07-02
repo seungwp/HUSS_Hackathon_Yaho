@@ -3,7 +3,7 @@
 **저자:** Na Do-hyang  
 **출처:** https://ltikorea.buk.io/@ka2098  
 **책 ID:** ka2098  
-**장르:** 치정/욕망  
+**장르:** Passion & Desire  
 
 The Water Mill
 

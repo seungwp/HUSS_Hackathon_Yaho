@@ -3,7 +3,7 @@
 **저자:** Hans-Jürgen Zaborowski  
 **출처:** https://ltikorea.buk.io/@ka2042  
 **책 ID:** ka2042  
-**장르:** 전래동화  
+**장르:** Fairy Tale  
 
 ## About The Digital Library of Korean Classics
 

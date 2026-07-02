@@ -3,7 +3,7 @@
 **저자:** Albrecht Huwe  
 **출처:** https://ltikorea.buk.io/@ka2041  
 **책 ID:** ka2041  
-**장르:** 전래동화  
+**장르:** Fairy Tale  
 
 ## About The Digital Library of Korean Classics
 

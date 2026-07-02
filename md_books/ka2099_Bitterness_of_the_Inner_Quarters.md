@@ -3,7 +3,7 @@
 **저자:** Na Hye-seok  
 **출처:** https://ltikorea.buk.io/@ka2099  
 **책 ID:** ka2099  
-**장르:** 사회비판  
+**장르:** Feminist Realism  
 
 Bitterness of the Inner Quarters
 

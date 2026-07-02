@@ -3,7 +3,7 @@
 **저자:** Hong-Tjyong-Ou and J. H. Rosny  
 **출처:** https://ltikorea.buk.io/@ka1997  
 **책 ID:** ka1997  
-**장르:** 로맨스  
+**장르:** Romance  
 
 ## About The Digital Library of Korean Classics
 

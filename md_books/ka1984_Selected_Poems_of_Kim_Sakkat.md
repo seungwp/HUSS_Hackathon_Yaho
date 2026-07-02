@@ -3,7 +3,7 @@
 **저자:** Kim Sakkat  
 **출처:** https://ltikorea.buk.io/@ka1984  
 **책 ID:** ka1984  
-**장르:** 풍자시  
+**장르:** Satirical Poetry  
 
 ## About The Digital Library of Korean Classics
 

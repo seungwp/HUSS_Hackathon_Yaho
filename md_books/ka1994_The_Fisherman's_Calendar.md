@@ -3,7 +3,7 @@
 **저자:** Yun Sondo  
 **출처:** https://ltikorea.buk.io/@ka1994  
 **책 ID:** ka1994  
-**장르:** 자연시  
+**장르:** Nature Poetry  
 
 ## About The Digital Library of Korean Classics
 

@@ -3,7 +3,7 @@
 **저자:** Kim Man-Choong  
 **출처:** https://ltikorea.buk.io/@ka2176  
 **책 ID:** ka2176  
-**장르:** 판타지  
+**장르:** Fantasy  
 
 ## About The Digital Library of Korean Classics
 

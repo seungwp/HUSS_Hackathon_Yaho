@@ -3,7 +3,7 @@
 **저자:** Joo-Young Kim  
 **출처:** https://ltikorea.buk.io/@ka2049  
 **책 ID:** ka2049  
-**장르:** 성장  
+**장르:** Coming-of-Age  
 
 Originally published in Korean as Geoul Sok Yeohaeng in 2001.
 

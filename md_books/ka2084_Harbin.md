@@ -3,7 +3,7 @@
 **저자:** Lee Hyoseok  
 **출처:** https://ltikorea.buk.io/@ka2084  
 **책 ID:** ka2084  
-**장르:** 심리  
+**장르:** Psychological Fiction  
 
 Harbin
 

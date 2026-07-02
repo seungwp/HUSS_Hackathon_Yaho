@@ -3,7 +3,7 @@
 **저자:** Na Do-hyang  
 **출처:** https://ltikorea.buk.io/@ka2089  
 **책 ID:** ka2089  
-**장르:** 비극  
+**장르:** Tragedy  
 
 The Downfall of Ji Hyeong-geun
 

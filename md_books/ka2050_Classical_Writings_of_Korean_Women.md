@@ -3,7 +3,7 @@
 **저자:** Keum-Won Kim  
 **출처:** https://ltikorea.buk.io/@ka2050  
 **책 ID:** ka2050  
-**장르:** 수필/기행  
+**장르:** Essays & Travel Writing  
 
 Translation Copyright © 2007 Kyung-Nyun Kim Richards & Steffen F. Richards
 

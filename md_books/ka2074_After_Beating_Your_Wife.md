@@ -3,7 +3,7 @@
 **저자:** Kim Nam-cheon  
 **출처:** https://ltikorea.buk.io/@ka2074  
 **책 ID:** ka2074  
-**장르:** 가족드라마  
+**장르:** Domestic Drama  
 
 After Beating Your Wife…
 
